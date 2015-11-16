@@ -3,6 +3,9 @@ Contains basic classes and a demonstration of hooking property changing and prop
 
 The project includes a form where the classes can be tested. Properties can be changed, which are updated to the form, and an output is displayed to the console.
 
+![Project Form](https://github.com/MarkPThomas/EventTransmission/blob/master/Form.jpg)
+![Sample Console Output](https://github.com/MarkPThomas/EventTransmission/blob/master/ConsoleOutputSample.jpg)
+
 # Methodology
 
 The setup of the test is that:
